@@ -1,5 +1,5 @@
 # 💫 About Me:
-Iam Rithwik Nambiar, i was born on 30 sep 2008.<br>Python Developer & Cyber-Security Enthusiast<br>Software Engineering <br>Currently exploring: Hardware Security & Network Protocols
+Iam Rithwik Nambiar.<br>Python Developer & Cyber-Security Enthusiast<br>Software Engineering <br>Currently exploring: Hardware Security & Network Protocols
 
 
 ## 🌐 Socials:
